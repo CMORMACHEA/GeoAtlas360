@@ -1,13 +1,13 @@
 {
- "name": "Atlas 3D de Mineralogía",
- "short_name": "Atlas Mineralogía",
+ "name": "GeoAtlas360",
+ "short_name": "GeoAtlas360",
  "lang": "es",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#f2f1ee",
  "theme_color": "#b0174d",
- "description": "Atlas 3D de Mineralogía · Ing. Carlo Magno ORMACHEA VALDEZ",
+ "description": "GeoAtlas360 · Ing. Carlo Magno ORMACHEA VALDEZ",
  "icons": [
   {
    "src": "icono-192.png",

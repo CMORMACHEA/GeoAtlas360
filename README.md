@@ -1,4 +1,4 @@
-# Atlas 3D de Mineralogía
+# GeoAtlas360
 
 **Autor: Ing. Carlo Magno ORMACHEA VALDEZ**
 
@@ -19,7 +19,7 @@ Después de la primera visita, el atlas también funciona sin internet: las secc
 
 © 2026 Ing. Carlo Magno ORMACHEA VALDEZ. Este atlas se distribuye bajo la licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Puedes usarlo, copiarlo y adaptarlo en docencia e investigación si cumples tres condiciones: citar al autor, no usarlo con fines comerciales y publicar las versiones modificadas con la misma licencia. Los detalles y los componentes de terceros están en el archivo [LICENSE](LICENSE).
 
-Cita sugerida: Ormachea Valdez, C. M. (2026). *Atlas 3D de Mineralogía*. https://cmormachea.github.io/Atlas-Mineralogia-CMO/
+Cita sugerida: Ormachea Valdez, C. M. (2026). *GeoAtlas360*. https://cmormachea.github.io/Atlas-Mineralogia-CMO/
 
 ## Créditos
 

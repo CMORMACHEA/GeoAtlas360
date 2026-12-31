@@ -1,4 +1,4 @@
-const V = 'atlas-1797268410';
+const V = 'atlas-1798721523';
 const BASE = ['./', 'index.html', 'petrografia.html', 'petro.css', 'manifest.webmanifest', 'icono-192.png', 'data/indice.json',
   'vendor/three/three.module.js', 'vendor/three/addons/controls/OrbitControls.js', 'vendor/three/addons/geometries/ConvexGeometry.js',
   'vendor/three/addons/math/ConvexHull.js', 'vendor/three/addons/renderers/CSS2DRenderer.js',
